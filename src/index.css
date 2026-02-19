@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-dark-bg: #0B0F2A;
+  --color-dark-panel: #111631;
+  --color-dark-card: #151A3A;
+  --color-dark-input: #1A1F42;
+  --color-dark-border: #252B52;
+  --color-violet-500: #8B5CF6;
+  --color-violet-600: #7C3AED;
+  --color-violet-700: #6D28D9;
+  --color-pink-500: #EC4899;
+  --color-accent-start: #7C3AED;
+  --color-accent-end: #EC4899;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0B0F2A;
+  font-family: 'Inter', sans-serif;
+  color: white;
+  overflow: hidden;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(17, 22, 49, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(139, 92, 246, 0.15);
+}
+
+.glass-strong {
+  background: rgba(17, 22, 49, 0.85);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  border: 1px solid rgba(139, 92, 246, 0.2);
+}
+
+/* Gradient accent */
+.gradient-accent {
+  background: linear-gradient(135deg, #7C3AED, #EC4899);
+}
+
+.gradient-accent-text {
+  background: linear-gradient(135deg, #7C3AED, #EC4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Neon glow */
+.neon-glow {
+  box-shadow: 0 0 25px rgba(139, 92, 246, 0.4);
+}
+
+.neon-glow-sm {
+  box-shadow: 0 0 15px rgba(139, 92, 246, 0.3);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0F2A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #252B52;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7C3AED;
+}
+
+/* Thumbnail glow border */
+.thumb-glow {
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  position: relative;
+}
+
+.thumb-glow.active {
+  border-color: #8B5CF6;
+  box-shadow: 0 0 12px rgba(139, 92, 246, 0.5);
+}
